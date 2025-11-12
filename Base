@@ -1,0 +1,7 @@
+# Mở Git Bash hoặc terminal
+git clone https://github.com/username/base-hello.git
+cd base-hello
+echo "# My first commit" >> README.md
+git add README.md
+git commit -m "First commit for Base requirement"
+git push origin main
